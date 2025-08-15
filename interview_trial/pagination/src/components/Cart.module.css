@@ -1,0 +1,10 @@
+.ul_1{
+    display: flex;
+    /* justify-content: center; */
+    gap: 20px;
+    text-align: center;
+}
+.ul_1 li{
+    list-style: none;
+
+}
